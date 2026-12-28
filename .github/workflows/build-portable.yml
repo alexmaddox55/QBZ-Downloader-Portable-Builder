@@ -91,10 +91,12 @@ jobs:
         working-directory: upstream
         shell: pwsh
         run: npm run bundle-binaries
-        
+
       - name: Install @electron/rebuild
+        working-directory: upstream
+        shell: pwsh
         run: npm install --no-save @electron/rebuild
-  
+
       - name: Rebuild native packages for Electron
         working-directory: upstream
         shell: pwsh
